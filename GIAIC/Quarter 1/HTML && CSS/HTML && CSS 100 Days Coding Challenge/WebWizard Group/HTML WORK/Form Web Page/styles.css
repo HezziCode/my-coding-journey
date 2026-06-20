@@ -1,0 +1,78 @@
+body {
+  background-image: url(one.jpg);
+}
+
+#one {
+  color: rgb(0, 0, 0);
+}
+
+#two {
+  color: rgb(49, 49, 49);
+  font-weight: bold;
+  font-size: medium;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#three {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: medium;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#four {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: medium;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#five {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: medium;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#six {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: medium;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#seven {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: medium;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#eight {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: medium;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#nine {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: medium;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#ten {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: medium;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#main {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+

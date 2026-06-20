@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.local
+.claude/
+out/
+dist/
+.next/
+.DS_Store
+coverage/

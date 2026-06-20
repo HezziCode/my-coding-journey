@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4e8ff;
+    margin: 0;
+    padding: 20px;
+}
+
+.Main {
+    display: grid;
+    grid-template-columns: 150px, 150px, 150px;
+    grid-template-rows: 150px, 150px, 150px;
+    grid-gap: 120px;
+    grid-auto-flow: column;
+    grid-auto-rows: minmax(110px, 450px);
+    grid-auto-columns: minmax(700px, 450px);
+    
+}
+
+.hobby-one {
+    background-color: #f06595;
+    border: 3px solid #480000;
+    color:black;
+    border-radius: 15px;
+    font-size: 25px;
+    font-family: 'Century Gothic';
+    font-weight: bolder;
+    justify-content: center;
+    
+}
+
+.hobby-two {
+    background-color: #f06595;
+    border: 5px solid #480000;
+    color:black;
+    border-radius: 15px;
+    font-size: 25px;
+    font-family: 'Century Gothic';
+    font-weight: bolder;
+}
+
+.hobby-three{
+    background-color: #f06595;
+    border: 5px solid #480000;
+    color:black;
+    border-radius: 15px;
+    font-size: 25px;
+    font-family: 'Century Gothic';
+    font-weight: bolder;
+}
+
+.hobby-four {
+    background-color: #f06595;
+    border: 3px solid #480000;
+    color:black;
+    border-radius: 15px;
+    font-size: 25px;
+    font-family: 'Century Gothic';
+    font-weight: bolder;
+}
+
+.hobby-five {
+    background-color: #f06595;
+    border: 5px solid #480000;
+    color:black;
+    border-radius: 15px;
+    font-size: 25px;
+    font-family: 'Century Gothic';
+    font-weight: bolder;
+}
+
+.hobby-six {
+    background-color: #f06595;
+    border: 3px solid #480000;
+    color:black;
+    border-radius: 15px;
+    font-size: 25px;
+    font-family: 'Century Gothic';
+    font-weight: bolder;
+}
+

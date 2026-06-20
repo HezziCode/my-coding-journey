@@ -1,0 +1,17 @@
+Class 17 
+
+Context APIs
+
+Redix
+
+use shopping card
+
+Stripe
+
+product store Sanity
+
+
+Clerk 
+
+
+Auth js

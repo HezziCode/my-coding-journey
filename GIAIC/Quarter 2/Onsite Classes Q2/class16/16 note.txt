@@ -1,0 +1,26 @@
+Authentication:
+Authorization:
+AuthJS
+Clerk is with Next.js
+MiddleWear:
+
+
+Today topics:
+Login APIs
+
+
+
+// src/app/api/login/route.ts
+export async function POST(req: Request) {
+    const { email } = await req.json();
+
+    // Mock user validation (replace with actual logic)
+    if (email === "muhammadhuzaifa200t@gmail.com") {
+        return new Response(JSON.stringify({ name: "Muhammad Huzaifa", email }), { status: 200 });
+    } else {
+        return new Response(
+            JSON.stringify({ message: "Invalid email address" }),
+            { status: 401 }
+        );
+    }
+}

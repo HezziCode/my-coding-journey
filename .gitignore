@@ -1,0 +1,14 @@
+# Global ignores for the entire journey repository
+node_modules/
+.env
+.env.*
+.DS_Store
+__pycache__/
+.venv/
+venv/
+*.pyc
+.next/
+dist/
+out/
+.claude/
+coverage/

@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch Context 7 MCP Server",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/context7_mcp_server.py",
+      "console": "integratedTerminal",
+      "env": {
+        "CONTEXT7_API_KEY": "${env:CONTEXT7_API_KEY}"
+      }
+    }
+  ]
+}

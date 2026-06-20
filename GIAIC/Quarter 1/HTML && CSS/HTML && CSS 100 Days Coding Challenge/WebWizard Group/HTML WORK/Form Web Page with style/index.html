@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="pic.png" />
+    <title>Fill the Form</title>
+    <style>
+      body {
+        background-color: thistle;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      h1 {
+        color: rgb(0, 26, 255);
+      }
+      input[type="text"],
+      input[type="email"],
+      input[type="number"],
+      textarea {
+        width: 230px;
+        padding: 12px 20px;
+        margin: 8px 0;
+        border: 1px solid #000000;
+      }
+    </style>
+  </head>
+  <body>
+    <center>
+      <h1>
+        <u><big>Contact Me</big></u>
+      </h1>
+      <form>
+        <label for="name">Name:</label><br />
+        <input
+          type="text"
+          name="name"
+          id="name"
+          placeholder="Enter your name"
+        />
+        <br /><br />
+        <label for="email">Email:</label><br />
+        <input type="email" name="Email" id="email" placeholder="Email@.com" />
+        <br /><br />
+        <label for="address">Address:</label><br />
+        <input
+          type="number"
+          name="address"
+          id="address"
+          placeholder="Your address"
+        />
+        <br /><br />
+        <label for="street">Street No:</label><br />
+        <input
+          type="text"
+          id="street"
+          name="street"
+          placeholder="123 Main St"
+          required
+        />
+        <br /><br />
+        <label for="phone">Phone:</label><br />
+        <input
+          type="number"
+          name="number"
+          id="phone"
+          placeholder="00-000-0000-00"
+        />
+        <br /><br />
+        <label for="message">Message:</label><br />
+        <textarea name="message" id="message" rows="7" cols="30">
+Enter your message...</textarea
+        >
+        <br /><br />
+        <input type="submit" id="submit" /><br />
+      </form>
+    </center>
+  </body>
+</html>

@@ -1,0 +1,62 @@
+# Environment variables (NEVER commit!)
+.env
+*.env
+
+# API credentials and tokens (NEVER commit!)
+credentials.json
+token.json
+token_send.json
+**/credentials.json
+**/token.json
+**/token_send.json
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Playwright auth sessions
+playwright/.auth/
+
+# Temp files
+*.tmp
+D:/
+
+# Screenshots
+see.png
+
+# Logs (optional - you may want to keep these)
+# vault/Logs/*.json
+
+# Playwright
+playwright/.auth/
+
+# Node modules (if using any Node tools)
+node_modules/
+
+# Render & Docker
+.dockerignore
+render.yaml.local
+*.render
+
+# Cloud deployment (keep credentials off remote)
+watchers/credentials.json
+watchers/token.json
+vault/.git/

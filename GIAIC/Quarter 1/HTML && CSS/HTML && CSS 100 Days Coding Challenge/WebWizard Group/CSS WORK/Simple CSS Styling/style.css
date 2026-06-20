@@ -1,0 +1,25 @@
+body {
+  background-color: lightpink;
+}
+
+h1 {
+  color: brown;
+}
+
+p {
+  font-style: italic;
+  font-size: larger;
+}
+
+#one {
+  color: rgb(128, 255, 0);
+}
+
+#two {
+  color: rgb(255, 0, 255);
+}
+
+#three {
+  color: rgb(0, 184, 245);
+}
+

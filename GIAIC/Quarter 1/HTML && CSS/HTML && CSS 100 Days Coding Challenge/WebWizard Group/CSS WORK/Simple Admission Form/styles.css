@@ -1,0 +1,79 @@
+.first {
+  font-size: 25pt;
+  font-family: "Century Gothic", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-transform: capitalize;
+  color: white;
+}
+
+.sec {
+  font-size: 18pt;
+  font-family: "Century Gothic", "Arial", "Helvetica Neue", Helvetica,
+    sans-serif;
+  color: white;
+}
+
+.third {
+  font-size: 14pt;
+  font-family: "Century Gothic", "Arial", "Helvetica Neue", Helvetica,
+    sans-serif;
+  text-align: center;
+}
+
+.four {
+  font-size: 10pt;
+  font-family: "Century Gothic", "Arial", "Helvetica Neue", Helvetica,
+    sans-serif;
+  text-align: left;
+  text-decoration: overline dotted;
+  padding-left: 20%;
+}
+
+.five {
+  font-size: 10pt;
+  font-family: "Century Gothic", "Arial", "Helvetica Neue", Helvetica,
+    sans-serif;
+  text-align: right;
+  text-decoration: overline dotted;
+  padding-right: 20%;
+}
+
+.Para {
+  font-size: 12pt;
+  font-family: "Century Gothic", "Arial", "Helvetica Neue", Helvetica,
+    sans-serif;
+  text-align: center;
+  font-weight: bolder;
+  color: white;
+}
+
+.img {
+  width: 280pt;
+  height: auto;
+}
+
+.hrsec {
+  border: none;
+  height: 7px;
+  background-color: rgb(152, 0, 0);
+}
+
+.hrthir {
+  border: none;
+  height: 12px;
+  background-color: rgb(152, 0, 0);
+}
+
+.tr {
+  background-color: lemonchiffon;
+  font-family: "Century Gothic";
+  font-size: 12.5pt;
+  font-weight: bolder;
+}
+
+.thir {
+  color: white;
+}
+
+body {
+  background-color: #000b70;
+}

@@ -1,0 +1,3 @@
+Generative AI (Gen AI) is a type of artificial intelligence that can create new content like text, images, music, or code. It learns patterns from existing data and generates similar, original content. Popular examples include ChatGPT for text and DALL·E for images. It's used in content creation, design, education, and more.
+
+Keyword: Generate karne wali AI = Generative AI

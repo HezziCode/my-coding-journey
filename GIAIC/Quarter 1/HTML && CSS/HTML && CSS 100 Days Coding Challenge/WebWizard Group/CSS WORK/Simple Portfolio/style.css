@@ -1,0 +1,26 @@
+#one {
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  font-family: "Roboto", sans-serif;
+  color: #333;
+}
+
+#two,
+#three,
+#four,
+#six #seven,
+#eight {
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+#five {
+  font-size: medium;
+}
+
+header,
+footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 10px 0;
+  margin: auto;
+}

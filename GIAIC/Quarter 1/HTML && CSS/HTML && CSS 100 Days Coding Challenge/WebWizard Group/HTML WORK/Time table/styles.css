@@ -1,0 +1,39 @@
+h1 {
+  color: darksalmon;
+  font-size: xx-large;
+  font-style: underline;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: lightblue;
+  color: rgb(0, 0, 0);
+  font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+thead {
+  color:rgb(0, 0, 0);
+  font-size:large;
+}
+
+td {
+  word-spacing: 5%;
+  text-align: center;
+  color: rgb(49, 49, 49);
+}
+
+table {
+  width: 80%;
+}
+
+p {
+  color: orangered;
+  background-color: whitesmoke;
+}
+
+ul {
+    list-style-type: circle;
+    color: rgb(0, 0, 0);
+    font-size: large;
+}

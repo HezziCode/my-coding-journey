@@ -1,0 +1,13 @@
+from fastapi import FastAPI
+from pydantic import BaseModel
+
+
+app = FastAPI()
+
+class Student(BaseModel):
+    student_name: str
+    student_id: int
+
+@app.post("/students")
+def create_student(student: Student):
+    return student

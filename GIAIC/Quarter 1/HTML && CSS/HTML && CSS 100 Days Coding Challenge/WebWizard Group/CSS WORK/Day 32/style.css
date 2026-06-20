@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    font-family:'Courier New', Courier, monospace;
+    background-color: #d4de9b;
+}
+  
+.navbar {
+    background-color: #333;
+    color: #fff;
+    position: relative;
+    
+}
+  
+.nav-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display:flex;
+}
+  
+.nav-list li {
+    margin: 0;
+    font-size: 25px;
+    padding: 21px;
+}
+  
+.nav-list a {
+    display: block;
+    padding: 14px 20px;
+    text-decoration: none;
+    color: #fff;
+    transition: background-color 0.3s;
+}
+  
+.nav-list a:hover {
+    background-color: #575757;
+}
+
+.menu-toggle-checkbox {
+    display: none;
+}
+
+.menu-toggle-label {
+    display: none;
+    background: #333;
+    color: #fff;
+    border: none;
+    padding: 14px 20px;
+    font-size: 24px;
+    cursor: pointer;
+}
+  
+ 
+@media (min-width: 1024px) {
+    .nav-list {
+      flex-direction: row;
+}
+}
+  
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .nav-list {
+      flex-direction: column;
+}
+}
+  
+  @media (max-width: 767px) {
+    .nav-list {
+      display: none;
+      flex-direction: column;
+      position: absolute;
+      top: 50px;
+      right: 0;
+      background-color: #333;
+      width: 100%;
+    }
+  
+    .menu-toggle-checkbox:checked ~ .nav-list {
+      display: flex;
+    }
+  
+    .menu-toggle-label {
+      display: block;
+    }
+  
+    .nav-list a {
+      padding: 14px;
+      text-align: center;
+    }
+  }
+  
